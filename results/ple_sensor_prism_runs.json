@@ -1,0 +1,1972 @@
+{
+  "per_branch": {
+    "Struct_Beam_BendingField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          10,
+          15,
+          31,
+          40,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7755566985716597,
+        "fault_rel_l2_pct": 3.937211480960073,
+        "max_cons_nom": 1.6292522886374172e-14,
+        "max_cons_fault": 1.4432899320127035e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 27.5,
+        "winkler90_nom_pct": 4.456617819338364,
+        "winkler90_fault_pct": 36.205686857192156,
+        "q90": 2.805176844124747
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          10,
+          15,
+          31,
+          40,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7780826954323654,
+        "fault_rel_l2_pct": 3.938370028259815,
+        "max_cons_nom": 0.03889542220425021,
+        "max_cons_fault": 0.04018227653741477,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 30.0,
+        "winkler90_nom_pct": 4.272481477840584,
+        "winkler90_fault_pct": 36.36267990154772,
+        "q90": 2.6588337829785162
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7394778772494793,
+        "fault_rel_l2_pct": 95.26067611290101,
+        "max_cons_nom": 1.404432126150823e-14,
+        "max_cons_fault": 3.3861802251067274e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 4.354471442759184,
+        "winkler90_fault_pct": 1180.2585306169935,
+        "q90": 2.686550930422223
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          16,
+          20,
+          21,
+          42,
+          51
+        ],
+        "nom_rel_l2_pct": 5.762759717852413,
+        "fault_rel_l2_pct": 517.8373099876746,
+        "max_cons_nom": 1.2878587085651816e-14,
+        "max_cons_fault": 2.603472992745992e-13,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 27.826750794281406,
+        "winkler90_fault_pct": 6205.842135817487,
+        "q90": 2.892182055376599
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          1,
+          18,
+          31,
+          40,
+          53
+        ],
+        "nom_rel_l2_pct": 5.459130651484453,
+        "fault_rel_l2_pct": 40.414182202969144,
+        "max_cons_nom": 1.1157741397482823e-14,
+        "max_cons_fault": 2.4924506902834764e-14,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 17.5,
+        "winkler90_nom_pct": 22.906838381649287,
+        "winkler90_fault_pct": 395.3387791822988,
+        "q90": 2.860881044841756
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.3206002048619545,
+        "fault_rel_l2_pct": 94.7984851334285,
+        "max_cons_nom": 0.21107154138317752,
+        "max_cons_fault": 0.383760073812467,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 9.248045353713955,
+        "winkler90_fault_pct": 1117.7412401221409,
+        "q90": 3.5124603398961125
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          10,
+          15,
+          31,
+          40,
+          53
+        ],
+        "nom_rel_l2_pct": 1.8339607162918838,
+        "fault_rel_l2_pct": 85.96345532583469,
+        "max_cons_nom": 1.0667779202283154,
+        "max_cons_fault": 5.960655758902228,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 13.28106967052939,
+        "winkler90_fault_pct": 1011.404077265026,
+        "q90": 11.380436710204123
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          10,
+          15,
+          31,
+          40,
+          53
+        ],
+        "nom_rel_l2_pct": 11.219060961006573,
+        "fault_rel_l2_pct": 27.904631910093325,
+        "max_cons_nom": 0.13381185142913055,
+        "max_cons_fault": 0.21776284445695726,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 37.5,
+        "winkler90_nom_pct": 83.3827863563441,
+        "winkler90_fault_pct": 150.24910759575465,
+        "q90": 12.222094397536008
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 9.108891549026144,
+        "fault_rel_l2_pct": 101.64377527785899,
+        "max_cons_nom": 2.867252248889086,
+        "max_cons_fault": 15.93363616037934,
+        "sim_cov90_nom_pct": 80.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 43.63899123735755,
+        "winkler90_fault_pct": 944.2991374593491,
+        "q90": 2.6753702880160404
+      }
+    },
+    "Aero_Airfoil_CpWake": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          17,
+          26,
+          34,
+          43,
+          51
+        ],
+        "nom_rel_l2_pct": 1.0583590736096018,
+        "fault_rel_l2_pct": 7.8130092081379106,
+        "max_cons_nom": 2.120525977034049e-14,
+        "max_cons_fault": 2.248201624865942e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 35.0,
+        "winkler90_nom_pct": 7.182939633632993,
+        "winkler90_fault_pct": 77.48652456536077,
+        "q90": 2.965233681176624
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          17,
+          26,
+          34,
+          43,
+          51
+        ],
+        "nom_rel_l2_pct": 1.0873258507523762,
+        "fault_rel_l2_pct": 7.8287164044743305,
+        "max_cons_nom": 0.219334108603294,
+        "max_cons_fault": 0.2197103397362123,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 35.0,
+        "winkler90_nom_pct": 7.059473551099631,
+        "winkler90_fault_pct": 77.73136716450759,
+        "q90": 2.7917828231617072
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.6602651524013101,
+        "fault_rel_l2_pct": 121.50126853493384,
+        "max_cons_nom": 1.687538997430238e-14,
+        "max_cons_fault": 2.8699265186560297e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 10.959160501701996,
+        "winkler90_fault_pct": 1703.1592066708085,
+        "q90": 3.262592555827017
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          29,
+          57,
+          60
+        ],
+        "nom_rel_l2_pct": 2.488403489658061,
+        "fault_rel_l2_pct": 273.3886317604791,
+        "max_cons_nom": 1.1268763699945339e-14,
+        "max_cons_fault": 5.595524044110789e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 15.232364113247844,
+        "winkler90_fault_pct": 3912.6744543088435,
+        "q90": 3.1168018120708876
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          5,
+          16,
+          33,
+          40,
+          50
+        ],
+        "nom_rel_l2_pct": 4.489086531435267,
+        "fault_rel_l2_pct": 27.38328404212142,
+        "max_cons_nom": 2.0317081350640365e-14,
+        "max_cons_fault": 1.915134717478395e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 22.5,
+        "winkler90_nom_pct": 23.958943403166558,
+        "winkler90_fault_pct": 249.79414036845645,
+        "q90": 2.8208797358452458
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 2.90379185519047,
+        "fault_rel_l2_pct": 129.5986438443769,
+        "max_cons_nom": 0.40049741035179304,
+        "max_cons_fault": 1.5336711668901548,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 16.116306526850074,
+        "winkler90_fault_pct": 1855.5768722165928,
+        "q90": 3.5952196292766967
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          17,
+          26,
+          34,
+          43,
+          51
+        ],
+        "nom_rel_l2_pct": 2.7676379897207815,
+        "fault_rel_l2_pct": 86.97216882854175,
+        "max_cons_nom": 1.811727746876306,
+        "max_cons_fault": 7.581989014101612,
+        "sim_cov90_nom_pct": 82.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 18.028008208604604,
+        "winkler90_fault_pct": 1047.6246081540714,
+        "q90": 9.643176659518648
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          17,
+          26,
+          34,
+          43,
+          51
+        ],
+        "nom_rel_l2_pct": 14.645441521052442,
+        "fault_rel_l2_pct": 40.2455407645749,
+        "max_cons_nom": 0.296855694294047,
+        "max_cons_fault": 0.34677266075141494,
+        "sim_cov90_nom_pct": 82.5,
+        "sim_cov90_fault_pct": 22.5,
+        "winkler90_nom_pct": 91.2487109476948,
+        "winkler90_fault_pct": 243.3231070711799,
+        "q90": 8.88270351055843
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 10.598671414114522,
+        "fault_rel_l2_pct": 109.4319440810455,
+        "max_cons_nom": 3.283361640271081,
+        "max_cons_fault": 17.00803539305903,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 62.202597984361525,
+        "winkler90_fault_pct": 967.1763341356731,
+        "q90": 2.7431273818640847
+      }
+    },
+    "Chem_PlugFlow_ConcTemp": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          7,
+          18,
+          29,
+          36,
+          50
+        ],
+        "nom_rel_l2_pct": 0.8168438743491413,
+        "fault_rel_l2_pct": 6.75141712007092,
+        "max_cons_nom": 4.5352610555937645e-14,
+        "max_cons_fault": 2.9781732635569824e-14,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 37.5,
+        "winkler90_nom_pct": 4.418758682917877,
+        "winkler90_fault_pct": 62.73791943633785,
+        "q90": 2.7126127659927515
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          7,
+          18,
+          29,
+          36,
+          50
+        ],
+        "nom_rel_l2_pct": 0.8308099955059536,
+        "fault_rel_l2_pct": 6.759207680106821,
+        "max_cons_nom": 0.21042688489287587,
+        "max_cons_fault": 0.22475306261936767,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 37.5,
+        "winkler90_nom_pct": 4.515177552598835,
+        "winkler90_fault_pct": 62.72396560596045,
+        "q90": 2.716009041485549
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.2386803829382922,
+        "fault_rel_l2_pct": 87.4693063809253,
+        "max_cons_nom": 3.241851231905457e-14,
+        "max_cons_fault": 7.32469640496447e-14,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 6.6249080556141395,
+        "winkler90_fault_pct": 1238.740054386361,
+        "q90": 2.852663485257158
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          19,
+          20,
+          35,
+          42,
+          48
+        ],
+        "nom_rel_l2_pct": 1.643840623294757,
+        "fault_rel_l2_pct": 126.43022572878176,
+        "max_cons_nom": 3.880229471064922e-14,
+        "max_cons_fault": 8.404388296412435e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 8.487461843537611,
+        "winkler90_fault_pct": 1742.2338577958994,
+        "q90": 3.0046843280245144
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          5,
+          18,
+          27,
+          35,
+          49
+        ],
+        "nom_rel_l2_pct": 1.8069262049044468,
+        "fault_rel_l2_pct": 10.12957494071025,
+        "max_cons_nom": 3.6415315207705135e-14,
+        "max_cons_fault": 3.1030733538273125e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 15.0,
+        "winkler90_nom_pct": 10.56050692914629,
+        "winkler90_fault_pct": 87.26544667813212,
+        "q90": 2.9936841039647764
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.5957429661225178,
+        "fault_rel_l2_pct": 87.0394189716852,
+        "max_cons_nom": 0.4416637572058683,
+        "max_cons_fault": 3.184129526314379,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 8.051654498629494,
+        "winkler90_fault_pct": 1260.117437632886,
+        "q90": 3.1467744738030996
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          7,
+          18,
+          29,
+          36,
+          50
+        ],
+        "nom_rel_l2_pct": 1.452815134466259,
+        "fault_rel_l2_pct": 61.95915580962463,
+        "max_cons_nom": 0.9980017511738455,
+        "max_cons_fault": 13.974843949001889,
+        "sim_cov90_nom_pct": 100.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 12.82579741998243,
+        "winkler90_fault_pct": 688.1780402646058,
+        "q90": 14.052212669061705
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          7,
+          18,
+          29,
+          36,
+          50
+        ],
+        "nom_rel_l2_pct": 6.567909698365538,
+        "fault_rel_l2_pct": 15.651030409405061,
+        "max_cons_nom": 0.2597786995582072,
+        "max_cons_fault": 0.35152745681213776,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 32.5,
+        "winkler90_nom_pct": 44.92153494742306,
+        "winkler90_fault_pct": 89.47299598763182,
+        "q90": 10.362331012810369
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 4.998584021993517,
+        "fault_rel_l2_pct": 79.69014463257452,
+        "max_cons_nom": 2.7646633886549425,
+        "max_cons_fault": 29.857886631423767,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 27.324398879839645,
+        "winkler90_fault_pct": 761.1207687067897,
+        "q90": 2.941481842090069
+      }
+    },
+    "EM_Waveguide_SkinField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          16,
+          24,
+          31,
+          42,
+          55
+        ],
+        "nom_rel_l2_pct": 0.6617138355286246,
+        "fault_rel_l2_pct": 1.6791004957105629,
+        "max_cons_nom": 4.141131881851834e-14,
+        "max_cons_fault": 4.296563105299356e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 62.5,
+        "winkler90_nom_pct": 3.8346770461414366,
+        "winkler90_fault_pct": 11.433063383297261,
+        "q90": 2.978151467399347
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          16,
+          24,
+          31,
+          42,
+          55
+        ],
+        "nom_rel_l2_pct": 0.6636210320420302,
+        "fault_rel_l2_pct": 1.6805404717047296,
+        "max_cons_nom": 0.12040494682418203,
+        "max_cons_fault": 0.12019653991758762,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 60.0,
+        "winkler90_nom_pct": 3.9553243629792263,
+        "winkler90_fault_pct": 11.451494425208873,
+        "q90": 3.062493379111767
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7179346799097306,
+        "fault_rel_l2_pct": 74.08164894406015,
+        "max_cons_nom": 3.430589146091734e-14,
+        "max_cons_fault": 4.718447854656915e-14,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 3.9220693977582415,
+        "winkler90_fault_pct": 803.5465838701055,
+        "q90": 2.6766412427023627
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          9,
+          31,
+          34,
+          45,
+          53
+        ],
+        "nom_rel_l2_pct": 1.1085568539843984,
+        "fault_rel_l2_pct": 81.97908233854955,
+        "max_cons_nom": 3.314015728506092e-14,
+        "max_cons_fault": 4.526934382909076e-14,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 5.283913983303092,
+        "winkler90_fault_pct": 840.537396162594,
+        "q90": 2.8892480336402797
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          3,
+          11,
+          16,
+          32,
+          42
+        ],
+        "nom_rel_l2_pct": 3.4359970672872038,
+        "fault_rel_l2_pct": 6.527814259546917,
+        "max_cons_nom": 3.805289416902724e-14,
+        "max_cons_fault": 2.8477220581635265e-14,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 50.0,
+        "winkler90_nom_pct": 15.017071484456045,
+        "winkler90_fault_pct": 48.15404911311343,
+        "q90": 3.1356164036200185
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.9401794774961538,
+        "fault_rel_l2_pct": 73.27002197704864,
+        "max_cons_nom": 0.115608225525613,
+        "max_cons_fault": 1.150989993497235,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 8.705021561987245,
+        "winkler90_fault_pct": 814.0857739187923,
+        "q90": 3.3473261413388298
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          16,
+          24,
+          31,
+          42,
+          55
+        ],
+        "nom_rel_l2_pct": 1.3439921195795492,
+        "fault_rel_l2_pct": 65.19623026171341,
+        "max_cons_nom": 1.3856830733584962,
+        "max_cons_fault": 19.945402955575325,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 10.059248217715387,
+        "winkler90_fault_pct": 747.8968801599904,
+        "q90": 10.702621266806723
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          16,
+          24,
+          31,
+          42,
+          55
+        ],
+        "nom_rel_l2_pct": 5.934997616191984,
+        "fault_rel_l2_pct": 14.280911456270502,
+        "max_cons_nom": 0.11979608966963164,
+        "max_cons_fault": 0.12573065194915645,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 60.0,
+        "winkler90_nom_pct": 50.07887074141519,
+        "winkler90_fault_pct": 88.86321398610565,
+        "q90": 11.697143053359834
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 4.820655712025538,
+        "fault_rel_l2_pct": 83.10441014287153,
+        "max_cons_nom": 2.375457059201914,
+        "max_cons_fault": 33.396743566309226,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 24.828579027280263,
+        "winkler90_fault_pct": 816.1993707769599,
+        "q90": 2.752136437366697
+      }
+    },
+    "Nuclear_Core_NeutronFlux": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          8,
+          24,
+          34,
+          41,
+          48
+        ],
+        "nom_rel_l2_pct": 0.8294694620214547,
+        "fault_rel_l2_pct": 6.175631239765212,
+        "max_cons_nom": 1.6153745008296028e-14,
+        "max_cons_fault": 1.4432899320127035e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 45.0,
+        "winkler90_nom_pct": 5.825962253845499,
+        "winkler90_fault_pct": 44.30812067295922,
+        "q90": 3.035456164953233
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          8,
+          24,
+          34,
+          41,
+          48
+        ],
+        "nom_rel_l2_pct": 0.833850099675314,
+        "fault_rel_l2_pct": 6.176501579051664,
+        "max_cons_nom": 0.07199712578329817,
+        "max_cons_fault": 0.07017130724738338,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 45.0,
+        "winkler90_nom_pct": 5.895008282273809,
+        "winkler90_fault_pct": 44.287921303930034,
+        "q90": 3.0328209483673785
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.013378623193986,
+        "fault_rel_l2_pct": 111.45681851249101,
+        "max_cons_nom": 1.3961054534661343e-14,
+        "max_cons_fault": 1.8207657603852567e-14,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 6.4044033754931515,
+        "winkler90_fault_pct": 1151.7373415317775,
+        "q90": 3.0559594444427867
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          10,
+          20,
+          40,
+          41,
+          52
+        ],
+        "nom_rel_l2_pct": 1.609815133302415,
+        "fault_rel_l2_pct": 177.00012091736752,
+        "max_cons_nom": 1.4988010832439613e-14,
+        "max_cons_fault": 2.2426505097428162e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 9.231648964292697,
+        "winkler90_fault_pct": 2090.564412258198,
+        "q90": 2.9946158098642894
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          8,
+          18,
+          24,
+          34,
+          48
+        ],
+        "nom_rel_l2_pct": 3.943563539262582,
+        "fault_rel_l2_pct": 44.917874952394925,
+        "max_cons_nom": 1.329492071988625e-14,
+        "max_cons_fault": 2.4924506902834764e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 20.0,
+        "winkler90_nom_pct": 25.607740893817823,
+        "winkler90_fault_pct": 412.98242874168454,
+        "q90": 3.39576794235455
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 4.328727343633294,
+        "fault_rel_l2_pct": 110.20675458224805,
+        "max_cons_nom": 0.32795179108119,
+        "max_cons_fault": 0.9143576755077898,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 29.081697441069434,
+        "winkler90_fault_pct": 1077.2021319945754,
+        "q90": 3.2275703776423263
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          8,
+          24,
+          34,
+          41,
+          48
+        ],
+        "nom_rel_l2_pct": 1.9601118717150308,
+        "fault_rel_l2_pct": 89.69970092889275,
+        "max_cons_nom": 0.6565323432575778,
+        "max_cons_fault": 7.054876050966963,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 19.923412425896693,
+        "winkler90_fault_pct": 939.1662936678116,
+        "q90": 13.708015560574122
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          8,
+          24,
+          34,
+          41,
+          48
+        ],
+        "nom_rel_l2_pct": 11.480994048090292,
+        "fault_rel_l2_pct": 41.593909168690104,
+        "max_cons_nom": 0.19166013619388955,
+        "max_cons_fault": 0.17931618266538052,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 30.0,
+        "winkler90_nom_pct": 95.96780986051128,
+        "winkler90_fault_pct": 241.20251826250987,
+        "q90": 11.63085877151933
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 13.035770062398555,
+        "fault_rel_l2_pct": 113.2265191930333,
+        "max_cons_nom": 2.8689028279212496,
+        "max_cons_fault": 14.095039102495956,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 71.90428022678407,
+        "winkler90_fault_pct": 963.1337463420487,
+        "q90": 2.768587697544816
+      }
+    },
+    "Space_Reentry_ThermalWall": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          16,
+          25,
+          33,
+          43,
+          49
+        ],
+        "nom_rel_l2_pct": 0.6748147085080978,
+        "fault_rel_l2_pct": 1.4158165692847693,
+        "max_cons_nom": 4.6879167214797235e-14,
+        "max_cons_fault": 4.6351811278100286e-14,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 47.5,
+        "winkler90_nom_pct": 3.7576038742972577,
+        "winkler90_fault_pct": 7.714601480987862,
+        "q90": 2.8129545221729533
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          16,
+          25,
+          33,
+          43,
+          49
+        ],
+        "nom_rel_l2_pct": 0.6774035509698166,
+        "fault_rel_l2_pct": 1.4176584228364948,
+        "max_cons_nom": 0.10782393508134991,
+        "max_cons_fault": 0.10724277190082376,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 45.0,
+        "winkler90_nom_pct": 3.7792407295836825,
+        "winkler90_fault_pct": 7.723079224666927,
+        "q90": 2.8170421643067494
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.0165500212705143,
+        "fault_rel_l2_pct": 102.3562263441753,
+        "max_cons_nom": 4.6351811278100286e-14,
+        "max_cons_fault": 1.2101430968414206e-13,
+        "sim_cov90_nom_pct": 80.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 5.033733797409833,
+        "winkler90_fault_pct": 1269.2803156443795,
+        "q90": 2.68375926065139
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          13,
+          15,
+          34,
+          39,
+          49
+        ],
+        "nom_rel_l2_pct": 0.8603203100559712,
+        "fault_rel_l2_pct": 87.53668990277905,
+        "max_cons_nom": 5.1458837191376006e-14,
+        "max_cons_fault": 6.217248937900877e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 4.463015471014157,
+        "winkler90_fault_pct": 1222.680914091728,
+        "q90": 2.6062021984462316
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          2,
+          15,
+          32,
+          41,
+          49
+        ],
+        "nom_rel_l2_pct": 1.5695115455687056,
+        "fault_rel_l2_pct": 5.090805393149026,
+        "max_cons_nom": 3.608224830031759e-14,
+        "max_cons_fault": 5.395683899678261e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 15.0,
+        "winkler90_nom_pct": 7.735729900967961,
+        "winkler90_fault_pct": 39.080007140314606,
+        "q90": 2.837650686040814
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.5039153006137638,
+        "fault_rel_l2_pct": 93.72363119185597,
+        "max_cons_nom": 0.18230006496124135,
+        "max_cons_fault": 1.503786172924353,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 7.377235652697348,
+        "winkler90_fault_pct": 1202.3888647698338,
+        "q90": 3.263241063746477
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          16,
+          25,
+          33,
+          43,
+          49
+        ],
+        "nom_rel_l2_pct": 1.8860786856793745,
+        "fault_rel_l2_pct": 75.40472705811302,
+        "max_cons_nom": 1.7497241080288286,
+        "max_cons_fault": 22.005236018148622,
+        "sim_cov90_nom_pct": 72.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 10.860929296061833,
+        "winkler90_fault_pct": 967.589000867484,
+        "q90": 9.568551558622115
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          16,
+          25,
+          33,
+          43,
+          49
+        ],
+        "nom_rel_l2_pct": 6.603442908101708,
+        "fault_rel_l2_pct": 15.23115821800349,
+        "max_cons_nom": 0.206005493382376,
+        "max_cons_fault": 0.21581362006625143,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 20.0,
+        "winkler90_nom_pct": 37.90742485837539,
+        "winkler90_fault_pct": 81.71675305253407,
+        "q90": 8.357040926607281
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 3.924844390369638,
+        "fault_rel_l2_pct": 106.79514229855576,
+        "max_cons_nom": 2.7185977658901956,
+        "max_cons_fault": 46.433523233103365,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 17.894268242322113,
+        "winkler90_fault_pct": 1117.8646149576869,
+        "q90": 2.662476416686282
+      }
+    },
+    "Geo_Aquifer_PorePressure": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          7,
+          21,
+          32,
+          37,
+          51
+        ],
+        "nom_rel_l2_pct": 0.6401504147236511,
+        "fault_rel_l2_pct": 1.8529547892283582,
+        "max_cons_nom": 4.321543123353422e-14,
+        "max_cons_fault": 2.3619994848900205e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 47.5,
+        "winkler90_nom_pct": 3.468356001004378,
+        "winkler90_fault_pct": 13.357708521530117,
+        "q90": 2.826113800961035
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          7,
+          21,
+          32,
+          37,
+          51
+        ],
+        "nom_rel_l2_pct": 0.6419103391003099,
+        "fault_rel_l2_pct": 1.8537293952096756,
+        "max_cons_nom": 0.05888861363030301,
+        "max_cons_fault": 0.047125806778929136,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 55.0,
+        "winkler90_nom_pct": 3.532162003697212,
+        "winkler90_fault_pct": 13.355729063065098,
+        "q90": 2.8714257554812193
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7845586588823144,
+        "fault_rel_l2_pct": 79.01932000484221,
+        "max_cons_nom": 2.248201624865942e-14,
+        "max_cons_fault": 3.147482274812319e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 4.291441644174605,
+        "winkler90_fault_pct": 1012.9477420958865,
+        "q90": 2.8809749766569266
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          11,
+          44,
+          45,
+          50,
+          57
+        ],
+        "nom_rel_l2_pct": 4.292337855401115,
+        "fault_rel_l2_pct": 176.72744959010856,
+        "max_cons_nom": 3.236300116782331e-14,
+        "max_cons_fault": 8.473777235451507e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 19.375427119511237,
+        "winkler90_fault_pct": 2302.0250824184127,
+        "q90": 2.5315411057483583
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          7,
+          21,
+          32,
+          37,
+          51
+        ],
+        "nom_rel_l2_pct": 2.1788391512218355,
+        "fault_rel_l2_pct": 13.265053480342758,
+        "max_cons_nom": 3.530509218307998e-14,
+        "max_cons_fault": 4.3798298321462426e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 25.0,
+        "winkler90_nom_pct": 12.00333663148931,
+        "winkler90_fault_pct": 120.00809907083108,
+        "q90": 2.510135281860003
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 2.6256581234141128,
+        "fault_rel_l2_pct": 74.16481516877187,
+        "max_cons_nom": 0.23078553600236462,
+        "max_cons_fault": 1.3113353780915622,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 15.582748138779333,
+        "winkler90_fault_pct": 867.7519431863541,
+        "q90": 2.909764703971838
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          7,
+          21,
+          32,
+          37,
+          51
+        ],
+        "nom_rel_l2_pct": 1.206017419247205,
+        "fault_rel_l2_pct": 61.73452753714628,
+        "max_cons_nom": 0.992987361138123,
+        "max_cons_fault": 12.907643680042012,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 9.234500709444292,
+        "winkler90_fault_pct": 686.7990253136188,
+        "q90": 10.161686414543755
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          7,
+          21,
+          32,
+          37,
+          51
+        ],
+        "nom_rel_l2_pct": 6.307275279755819,
+        "fault_rel_l2_pct": 14.67863414378856,
+        "max_cons_nom": 0.12085527289182127,
+        "max_cons_fault": 0.1509990910197837,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 47.5,
+        "winkler90_nom_pct": 51.67255370432046,
+        "winkler90_fault_pct": 87.67541457285238,
+        "q90": 14.60950451742648
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 4.993909173913279,
+        "fault_rel_l2_pct": 76.77135555799795,
+        "max_cons_nom": 2.460334479999648,
+        "max_cons_fault": 28.10764526584042,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 23.403732781617094,
+        "winkler90_fault_pct": 740.8944470062808,
+        "q90": 2.726325528038792
+      }
+    },
+    "Robo_FlexLink_StrainField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          16,
+          24,
+          30,
+          40,
+          54
+        ],
+        "nom_rel_l2_pct": 0.7534909755784017,
+        "fault_rel_l2_pct": 3.1485353643330507,
+        "max_cons_nom": 2.2593038551121936e-14,
+        "max_cons_fault": 2.786659791809143e-14,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 42.5,
+        "winkler90_nom_pct": 4.473948823177602,
+        "winkler90_fault_pct": 22.871407336996896,
+        "q90": 3.016203900536139
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          16,
+          24,
+          30,
+          40,
+          54
+        ],
+        "nom_rel_l2_pct": 0.7575484661327794,
+        "fault_rel_l2_pct": 3.1515682941002163,
+        "max_cons_nom": 0.09320927938782089,
+        "max_cons_fault": 0.09363099301449976,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 42.5,
+        "winkler90_nom_pct": 4.613591924565487,
+        "winkler90_fault_pct": 22.871733856438066,
+        "q90": 3.0701551308223225
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.831729956384154,
+        "fault_rel_l2_pct": 95.05316577381106,
+        "max_cons_nom": 1.8540724511240114e-14,
+        "max_cons_fault": 3.322342401190781e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 5.540121179070079,
+        "winkler90_fault_pct": 992.7806709896747,
+        "q90": 3.018052283634741
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          9,
+          11,
+          28,
+          53,
+          54
+        ],
+        "nom_rel_l2_pct": 7.665051878377528,
+        "fault_rel_l2_pct": 161.44998291203638,
+        "max_cons_nom": 3.6637359812630166e-14,
+        "max_cons_fault": 3.191891195797325e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 19.60653583752885,
+        "winkler90_fault_pct": 1742.3173960941488,
+        "q90": 2.84773461564484
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          5,
+          17,
+          27,
+          30,
+          54
+        ],
+        "nom_rel_l2_pct": 8.116048558023337,
+        "fault_rel_l2_pct": 8.993680608127985,
+        "max_cons_nom": 2.55351295663786e-14,
+        "max_cons_fault": 3.3306690738754696e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 42.5,
+        "winkler90_nom_pct": 23.40041282814554,
+        "winkler90_fault_pct": 35.53126217045185,
+        "q90": 3.1905645754794203
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.5263665408872558,
+        "fault_rel_l2_pct": 96.67577594945745,
+        "max_cons_nom": 0.1853458756840487,
+        "max_cons_fault": 0.3582026929608761,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 9.532058551380961,
+        "winkler90_fault_pct": 1028.5188573538767,
+        "q90": 3.420019351811959
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          16,
+          24,
+          30,
+          40,
+          54
+        ],
+        "nom_rel_l2_pct": 1.9658233501936464,
+        "fault_rel_l2_pct": 79.3206948885664,
+        "max_cons_nom": 1.1912172861937513,
+        "max_cons_fault": 7.84446123281743,
+        "sim_cov90_nom_pct": 100.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 17.26213377175148,
+        "winkler90_fault_pct": 889.3067381215851,
+        "q90": 15.303526109088338
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          16,
+          24,
+          30,
+          40,
+          54
+        ],
+        "nom_rel_l2_pct": 10.31999295592232,
+        "fault_rel_l2_pct": 23.836620897910734,
+        "max_cons_nom": 0.14818495206438995,
+        "max_cons_fault": 0.1695588557111923,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 40.0,
+        "winkler90_nom_pct": 77.48419940047722,
+        "winkler90_fault_pct": 127.83230549604465,
+        "q90": 13.079246736471989
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 8.791140338247114,
+        "fault_rel_l2_pct": 105.02225366211083,
+        "max_cons_nom": 2.4774786914824105,
+        "max_cons_fault": 19.94543875994536,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 46.552288047194935,
+        "winkler90_fault_pct": 964.5100336523585,
+        "q90": 3.0880942424014743
+      }
+    },
+    "Mat_Composite_StressField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          7,
+          16,
+          26,
+          33,
+          50
+        ],
+        "nom_rel_l2_pct": 0.689730914906338,
+        "fault_rel_l2_pct": 2.488073689517516,
+        "max_cons_nom": 2.32314167902814e-14,
+        "max_cons_fault": 3.3056890558214036e-14,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 52.5,
+        "winkler90_nom_pct": 3.824134029903642,
+        "winkler90_fault_pct": 21.720742236802995,
+        "q90": 2.596069863546495
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          7,
+          16,
+          26,
+          33,
+          50
+        ],
+        "nom_rel_l2_pct": 0.6930784899031858,
+        "fault_rel_l2_pct": 2.4900437146074426,
+        "max_cons_nom": 0.07348243915600655,
+        "max_cons_fault": 0.05674528278486385,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 55.0,
+        "winkler90_nom_pct": 3.9518255068263257,
+        "winkler90_fault_pct": 21.74883541246077,
+        "q90": 2.664023137599473
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.0127398589831886,
+        "fault_rel_l2_pct": 103.2839148836661,
+        "max_cons_nom": 3.186340080674199e-14,
+        "max_cons_fault": 9.403589018575076e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 5.690835898273941,
+        "winkler90_fault_pct": 1467.9279419530126,
+        "q90": 2.8998140238090175
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          10,
+          12,
+          19,
+          38,
+          42
+        ],
+        "nom_rel_l2_pct": 1.339325858301109,
+        "fault_rel_l2_pct": 143.72989014697572,
+        "max_cons_nom": 2.3703261575747092e-14,
+        "max_cons_fault": 1.1107781361374691e-13,
+        "sim_cov90_nom_pct": 100.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 8.297172910459192,
+        "winkler90_fault_pct": 1973.3899399372938,
+        "q90": 3.061393097392046
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          1,
+          16,
+          25,
+          33,
+          51
+        ],
+        "nom_rel_l2_pct": 3.7562099250525867,
+        "fault_rel_l2_pct": 13.618336546825105,
+        "max_cons_nom": 2.7880475705899244e-14,
+        "max_cons_fault": 2.983724378680108e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 30.0,
+        "winkler90_nom_pct": 20.08323897798433,
+        "winkler90_fault_pct": 126.25966357834348,
+        "q90": 3.1118238090992696
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.1344991987010364,
+        "fault_rel_l2_pct": 103.80878786042226,
+        "max_cons_nom": 0.11147164566900841,
+        "max_cons_fault": 0.8975213063791155,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 6.782229890194887,
+        "winkler90_fault_pct": 1455.982224275474,
+        "q90": 3.710701568544597
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          7,
+          16,
+          26,
+          33,
+          50
+        ],
+        "nom_rel_l2_pct": 1.5960505494432327,
+        "fault_rel_l2_pct": 69.83061681916014,
+        "max_cons_nom": 1.208072437449869,
+        "max_cons_fault": 10.761036252595668,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 10.700090462067138,
+        "winkler90_fault_pct": 828.187430871528,
+        "q90": 11.350810079204948
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          7,
+          16,
+          26,
+          33,
+          50
+        ],
+        "nom_rel_l2_pct": 9.419481290982535,
+        "fault_rel_l2_pct": 20.130131568657173,
+        "max_cons_nom": 0.13466027891747967,
+        "max_cons_fault": 0.16016755198955768,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 32.5,
+        "winkler90_nom_pct": 60.31965547459422,
+        "winkler90_fault_pct": 117.87878549393517,
+        "q90": 10.33806108114434
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 6.8771525331727785,
+        "fault_rel_l2_pct": 90.79844647743025,
+        "max_cons_nom": 2.7343636055322906,
+        "max_cons_fault": 26.438242618220713,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 31.84389076259931,
+        "winkler90_fault_pct": 874.9185926178043,
+        "q90": 3.10854751234945
+      }
+    },
+    "AcoustOpt_Duct_ModalField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          18,
+          29,
+          37,
+          46,
+          53
+        ],
+        "nom_rel_l2_pct": 1.1615569476176026,
+        "fault_rel_l2_pct": 8.991196000204528,
+        "max_cons_nom": 1.659783421814609e-14,
+        "max_cons_fault": 1.482147737874584e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 57.5,
+        "winkler90_nom_pct": 7.376275882299659,
+        "winkler90_fault_pct": 92.67643589358256,
+        "q90": 3.5097228809101972
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          18,
+          29,
+          37,
+          46,
+          53
+        ],
+        "nom_rel_l2_pct": 1.1813106809970964,
+        "fault_rel_l2_pct": 8.999846149879284,
+        "max_cons_nom": 0.10878052771486607,
+        "max_cons_fault": 0.061022727120837825,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 57.5,
+        "winkler90_nom_pct": 7.452727247990535,
+        "winkler90_fault_pct": 92.69921389204396,
+        "q90": 3.462242935858207
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 2.7995640718266808,
+        "fault_rel_l2_pct": 176.4356548575518,
+        "max_cons_nom": 1.0769163338864018e-14,
+        "max_cons_fault": 3.036459972349803e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 15.487739165561715,
+        "winkler90_fault_pct": 2480.4001767514155,
+        "q90": 2.5423758138850263
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          14,
+          40,
+          44,
+          48,
+          58
+        ],
+        "nom_rel_l2_pct": 2.062540358954588,
+        "fault_rel_l2_pct": 203.0738082163212,
+        "max_cons_nom": 8.992806499463768e-15,
+        "max_cons_fault": 4.216071936014032e-14,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 9.62289196735868,
+        "winkler90_fault_pct": 2846.794657636411,
+        "q90": 2.774133858450235
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          6,
+          18,
+          30,
+          36,
+          52
+        ],
+        "nom_rel_l2_pct": 8.30490361089456,
+        "fault_rel_l2_pct": 68.44574015269143,
+        "max_cons_nom": 1.7208456881689926e-14,
+        "max_cons_fault": 1.529332216421153e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 2.5,
+        "winkler90_nom_pct": 38.600609965408,
+        "winkler90_fault_pct": 641.703157519675,
+        "q90": 2.5857089309322885
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 4.158056328946315,
+        "fault_rel_l2_pct": 190.8215924251702,
+        "max_cons_nom": 0.24984673831568094,
+        "max_cons_fault": 2.1445577988001663,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 25.017446933365097,
+        "winkler90_fault_pct": 2682.667357744459,
+        "q90": 3.5563594095800233
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          18,
+          29,
+          37,
+          46,
+          53
+        ],
+        "nom_rel_l2_pct": 2.4893390152312818,
+        "fault_rel_l2_pct": 91.77266043066945,
+        "max_cons_nom": 1.0889332523143027,
+        "max_cons_fault": 4.307236828871242,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 20.491886142093694,
+        "winkler90_fault_pct": 1174.4315766304012,
+        "q90": 13.137683582685387
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          18,
+          29,
+          37,
+          46,
+          53
+        ],
+        "nom_rel_l2_pct": 18.59791952097777,
+        "fault_rel_l2_pct": 37.02383883865079,
+        "max_cons_nom": 0.20205210776591132,
+        "max_cons_fault": 0.20812685729427172,
+        "sim_cov90_nom_pct": 75.0,
+        "sim_cov90_fault_pct": 35.0,
+        "winkler90_nom_pct": 121.76691837596687,
+        "winkler90_fault_pct": 212.49424671618127,
+        "q90": 10.024011030756675
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 17.178722343274586,
+        "fault_rel_l2_pct": 114.91905006089492,
+        "max_cons_nom": 3.7027272544663337,
+        "max_cons_fault": 13.533997751280745,
+        "sim_cov90_nom_pct": 85.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 80.13592683145536,
+        "winkler90_fault_pct": 960.1675060453965,
+        "q90": 2.696994961788647
+      }
+    },
+    "Echem_Cell_PotentialField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          16,
+          25,
+          32,
+          41,
+          55
+        ],
+        "nom_rel_l2_pct": 0.6221337631145372,
+        "fault_rel_l2_pct": 2.1537681192729283,
+        "max_cons_nom": 4.318767565791859e-14,
+        "max_cons_fault": 3.555489236362064e-14,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 50.0,
+        "winkler90_nom_pct": 3.274834237502489,
+        "winkler90_fault_pct": 14.379694279389861,
+        "q90": 2.6454706923976987
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          16,
+          25,
+          32,
+          41,
+          55
+        ],
+        "nom_rel_l2_pct": 0.6240626982087496,
+        "fault_rel_l2_pct": 2.155423448096498,
+        "max_cons_nom": 0.1531942107444813,
+        "max_cons_fault": 0.15292747802913526,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 47.5,
+        "winkler90_nom_pct": 3.271876053646877,
+        "winkler90_fault_pct": 14.381286242582622,
+        "q90": 2.6247023397516873
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7453245039460101,
+        "fault_rel_l2_pct": 85.31119601933347,
+        "max_cons_nom": 4.318767565791859e-14,
+        "max_cons_fault": 5.601075159233915e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 3.641813781210319,
+        "winkler90_fault_pct": 872.3835643816649,
+        "q90": 2.713676262772758
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          7,
+          15,
+          19,
+          31,
+          59
+        ],
+        "nom_rel_l2_pct": 1.8189194011799152,
+        "fault_rel_l2_pct": 280.8562932463772,
+        "max_cons_nom": 4.207745263329343e-14,
+        "max_cons_fault": 1.501299085049368e-13,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 11.352515047952613,
+        "winkler90_fault_pct": 3118.0799777493453,
+        "q90": 2.891499591544777
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          3,
+          11,
+          16,
+          32,
+          41
+        ],
+        "nom_rel_l2_pct": 2.2452933792105334,
+        "fault_rel_l2_pct": 3.2965584350662267,
+        "max_cons_nom": 4.873879078104437e-14,
+        "max_cons_fault": 6.322720125240266e-14,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 40.0,
+        "winkler90_nom_pct": 10.450650686175589,
+        "winkler90_fault_pct": 21.377276084225464,
+        "q90": 2.750536420837621
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 1.042004940926371,
+        "fault_rel_l2_pct": 80.05140497341962,
+        "max_cons_nom": 0.21330698181304159,
+        "max_cons_fault": 0.5442966422917114,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 6.269289318916848,
+        "winkler90_fault_pct": 885.9758474130606,
+        "q90": 3.855288151362549
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          16,
+          25,
+          32,
+          41,
+          55
+        ],
+        "nom_rel_l2_pct": 1.3189741781719821,
+        "fault_rel_l2_pct": 67.09097195921538,
+        "max_cons_nom": 1.7958809625686813,
+        "max_cons_fault": 35.935247959347244,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 9.850644640572016,
+        "winkler90_fault_pct": 788.0735502608592,
+        "q90": 12.824546034465222
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          16,
+          25,
+          32,
+          41,
+          55
+        ],
+        "nom_rel_l2_pct": 6.071400545865484,
+        "fault_rel_l2_pct": 12.18644194048069,
+        "max_cons_nom": 0.19578213955734702,
+        "max_cons_fault": 0.16956316103728214,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 52.5,
+        "winkler90_nom_pct": 47.69822136872022,
+        "winkler90_fault_pct": 77.02367629873126,
+        "q90": 12.714888119665396
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 4.900309390413206,
+        "fault_rel_l2_pct": 94.7901402678566,
+        "max_cons_nom": 3.0839046839014777,
+        "max_cons_fault": 31.21329812698131,
+        "sim_cov90_nom_pct": 90.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 24.7188258756308,
+        "winkler90_fault_pct": 942.5853420196754,
+        "q90": 2.7709790166680994
+      }
+    },
+    "Therm_FinArray_TempField": {
+      "BW_PLE_SENSOR_RECON_PRISM": {
+        "sensors": [
+          13,
+          20,
+          30,
+          39,
+          51
+        ],
+        "nom_rel_l2_pct": 0.6199725711290134,
+        "fault_rel_l2_pct": 1.5004543899494276,
+        "max_cons_nom": 7.982503547054876e-14,
+        "max_cons_fault": 3.907985046680551e-14,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 50.0,
+        "winkler90_nom_pct": 3.3463262236131284,
+        "winkler90_fault_pct": 9.185974709731877,
+        "q90": 2.8007913727960516
+      },
+      "Abl_NoConservationProj": {
+        "sensors": [
+          13,
+          20,
+          30,
+          39,
+          51
+        ],
+        "nom_rel_l2_pct": 0.6214245168872423,
+        "fault_rel_l2_pct": 1.5017945934365151,
+        "max_cons_nom": 0.07122836038364173,
+        "max_cons_fault": 0.07211301208098835,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 50.0,
+        "winkler90_nom_pct": 3.369002699378394,
+        "winkler90_fault_pct": 9.202359606962442,
+        "q90": 2.806380806433689
+      },
+      "Uniform_Grid_GappyPOD": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.6356197945696996,
+        "fault_rel_l2_pct": 86.17054917271996,
+        "max_cons_nom": 6.50868248186498e-14,
+        "max_cons_fault": 7.988054662178001e-14,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 4.120098283580914,
+        "winkler90_fault_pct": 999.524385978208,
+        "q90": 3.0314896960347433
+      },
+      "Random_Sensor_GappyPOD": {
+        "sensors": [
+          10,
+          17,
+          21,
+          29,
+          47
+        ],
+        "nom_rel_l2_pct": 1.963449318926612,
+        "fault_rel_l2_pct": 170.40739030353328,
+        "max_cons_nom": 6.705747068735946e-14,
+        "max_cons_fault": 9.550693569337909e-14,
+        "sim_cov90_nom_pct": 100.0,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 8.796598033563901,
+        "winkler90_fault_pct": 1885.1395489421714,
+        "q90": 3.0795221483472073
+      },
+      "Abl_NoPhysicsAnchor": {
+        "sensors": [
+          4,
+          11,
+          20,
+          31,
+          51
+        ],
+        "nom_rel_l2_pct": 2.632642730191364,
+        "fault_rel_l2_pct": 4.987162376894139,
+        "max_cons_nom": 5.4289905904170155e-14,
+        "max_cons_fault": 5.140332604014475e-14,
+        "sim_cov90_nom_pct": 95.0,
+        "sim_cov90_fault_pct": 27.5,
+        "winkler90_nom_pct": 10.924099466332768,
+        "winkler90_fault_pct": 30.950862592695035,
+        "q90": 2.8433037372401584
+      },
+      "Direct_GPR_Uniform": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 0.7522767369577891,
+        "fault_rel_l2_pct": 84.39235299220317,
+        "max_cons_nom": 0.10487421994251062,
+        "max_cons_fault": 1.2224596392633194,
+        "sim_cov90_nom_pct": 97.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 5.243105717542127,
+        "winkler90_fault_pct": 1016.8676185866971,
+        "q90": 4.059877307193935
+      },
+      "Direct_MLP_Sparse": {
+        "sensors": [
+          13,
+          20,
+          30,
+          39,
+          51
+        ],
+        "nom_rel_l2_pct": 1.1075339406288882,
+        "fault_rel_l2_pct": 64.14015960451357,
+        "max_cons_nom": 2.100689741217634,
+        "max_cons_fault": 16.999897710010078,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 8.137327517609105,
+        "winkler90_fault_pct": 750.9082262146555,
+        "q90": 9.856540995701947
+      },
+      "Direct_CatBoost_Sparse": {
+        "sensors": [
+          13,
+          20,
+          30,
+          39,
+          51
+        ],
+        "nom_rel_l2_pct": 6.04565788786468,
+        "fault_rel_l2_pct": 14.925146202587815,
+        "max_cons_nom": 0.13195553453253409,
+        "max_cons_fault": 0.2073607820586332,
+        "sim_cov90_nom_pct": 87.5,
+        "sim_cov90_fault_pct": 30.0,
+        "winkler90_nom_pct": 43.29899263841999,
+        "winkler90_fault_pct": 99.58123069124724,
+        "q90": 9.951550577255952
+      },
+      "Cubic_Spline_Interp": {
+        "sensors": [
+          10,
+          21,
+          32,
+          42,
+          53
+        ],
+        "nom_rel_l2_pct": 3.333788724577098,
+        "fault_rel_l2_pct": 94.48201769222946,
+        "max_cons_nom": 2.5537066351364532,
+        "max_cons_fault": 46.82457766894919,
+        "sim_cov90_nom_pct": 92.5,
+        "sim_cov90_fault_pct": 0.0,
+        "winkler90_nom_pct": 18.32668595114827,
+        "winkler90_fault_pct": 968.3092606896578,
+        "q90": 2.9802656889264987
+      }
+    }
+  }
+}

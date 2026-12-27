@@ -1,0 +1,148 @@
+{
+  "dataset_file": "ple_sensor_12branch_datasets.npz",
+  "dataset_bytes": 3243446,
+  "dataset_sha256": "342f859a450db88f493c1e2833739fbdf96e0c9717615243217de504bb510dbc",
+  "n_branches": 12,
+  "m_nodes": 64,
+  "k_sensors": 5,
+  "sensor_fraction_pct": 7.81,
+  "n_train_per_branch": 80,
+  "n_cal_per_branch": 56,
+  "n_test_per_branch": 40,
+  "total_exact_pde_solves": 2112,
+  "total_unseen_test_cases": 480,
+  "branches": {
+    "Struct_Beam_BendingField": {
+      "branch": "Structural",
+      "unit": "mm",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.0018763839913331557,
+      "field_rms": 0.22075105780390064,
+      "max_pde_res": 3.822705128966821e-14,
+      "max_cons_res": 3.297362383136715e-14
+    },
+    "Aero_Airfoil_CpWake": {
+      "branch": "Aero/CFD",
+      "unit": "Cp",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.0030490201678975305,
+      "field_rms": 0.3387800186552812,
+      "max_pde_res": 3.114249048538397e-14,
+      "max_cons_res": 3.930189507173054e-14
+    },
+    "Chem_PlugFlow_ConcTemp": {
+      "branch": "Chemical",
+      "unit": "mol/L",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.006208859500983367,
+      "field_rms": 0.7304540589392197,
+      "max_pde_res": 6.968168202845311e-14,
+      "max_cons_res": 6.983302824892235e-14
+    },
+    "EM_Waveguide_SkinField": {
+      "branch": "Electromagnetics",
+      "unit": "A/m",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.0052467931797970276,
+      "field_rms": 0.5829770199774476,
+      "max_pde_res": 1.0693362316213556e-13,
+      "max_cons_res": 1.1246559239452836e-13
+    },
+    "Nuclear_Core_NeutronFlux": {
+      "branch": "Nuclear/Plasma",
+      "unit": "1e13 n/cm2s",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.001664308418168139,
+      "field_rms": 0.19580099037272222,
+      "max_pde_res": 2.6077716699041416e-14,
+      "max_cons_res": 5.3110293940505926e-14
+    },
+    "Space_Reentry_ThermalWall": {
+      "branch": "Aerospace/Space",
+      "unit": "kK",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.007890246366183877,
+      "field_rms": 0.8766940406870976,
+      "max_pde_res": 1.5141009997926597e-13,
+      "max_cons_res": 9.706124792785431e-14
+    },
+    "Geo_Aquifer_PorePressure": {
+      "branch": "Geoseismic",
+      "unit": "MPa",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.0036709076381795064,
+      "field_rms": 0.43187148684464777,
+      "max_pde_res": 7.737708278335415e-14,
+      "max_cons_res": 6.361577931102147e-14
+    },
+    "Robo_FlexLink_StrainField": {
+      "branch": "Robotics/Mechatr",
+      "unit": "mstrain",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.0023171401703617066,
+      "field_rms": 0.25746001892907855,
+      "max_pde_res": 6.000462875273772e-14,
+      "max_cons_res": 4.4575454438700035e-14
+    },
+    "Mat_Composite_StressField": {
+      "branch": "Materials/Fract",
+      "unit": "GPa",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.004283590179939161,
+      "field_rms": 0.5039517858751954,
+      "max_pde_res": 6.052860684659627e-14,
+      "max_cons_res": 9.742207041085749e-14
+    },
+    "AcoustOpt_Duct_ModalField": {
+      "branch": "Acoustics/Optics",
+      "unit": "Pa",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.00217226430400399,
+      "field_rms": 0.2413627004448878,
+      "max_pde_res": 1.639756869321668e-14,
+      "max_cons_res": 2.939315457695102e-14
+    },
+    "Echem_Cell_PotentialField": {
+      "branch": "Electrochem/Bio",
+      "unit": "V",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.005521081417823091,
+      "field_rms": 0.6495389903321283,
+      "max_pde_res": 5.3615775377886e-14,
+      "max_cons_res": 7.915890165577366e-14
+    },
+    "Therm_FinArray_TempField": {
+      "branch": "Thermal/Energy",
+      "unit": "degC",
+      "n_train": 80,
+      "n_cal": 56,
+      "n_test": 40,
+      "sigma_obs": 0.006188245735047359,
+      "field_rms": 0.7280289100055716,
+      "max_pde_res": 9.942394878152588e-14,
+      "max_cons_res": 1.0344503031944896e-13
+    }
+  }
+}

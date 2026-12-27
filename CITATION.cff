@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use BW-PLE-SENSOR-RECON-PRISM, please cite this work.
+title: "BW-PLE-SENSOR-RECON-PRISM: Fault-Tolerant Oversampled QR-Pivoted Physics-POD/DEIM Sensor Placement, Exact Sobolev-H1 Conservation-Projected Gappy-POD, and Simultaneous 64-Node Conformal Field Tubes Across Twelve Physical Engineering Branches"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+version: 1.0.0
+license: Apache-2.0
+url: https://github.com/c1theo/BW-PLE-SENSOR-RECON-PRISM
